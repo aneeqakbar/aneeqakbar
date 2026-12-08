@@ -6,10 +6,6 @@
       <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
     </a>
   </div>
-  
-  <div>
-    <img src="https://komarev.com/ghpvc/?username=aneeqakbar&style=flat-square&color=blue" alt=""/>
-  </div>
 
   <h1>
     hey there
@@ -17,74 +13,36 @@
   </h1>
 </div>
 
-<div align="center">
-  <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="600" height="300"/>
-</div>
+### :man_technologist: About Me :
 
-### :woman_technologist: About Me :
-<div>
-  <p>Hello! 👋 I'm a passionate Full Stack Software Engineer from Pakistan <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="30">.</p>
-  
-  - 🔭 Currently, I am working as a Software Engineer, contributing to both frontend and backend development to create robust web applications.
-    
-  - 🌱 I am also delving into the world of Devops, exploring new ways to deploy my applications on cloud.
-  
-  - ⚡ During my free time, you can find me reading books, solving interesting problems and staying updated by reading tech articles.
-  
-  - 📬 How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-kakbar-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/aneeq-akbar/)
-  
-</div>
+Hello! 👋 I'm Aneeq, a software engineer who likes building AI products and the systems underneath them.
+
+- 🔭 Currently a Founding Software Engineer at [Weave](https://weave.gl), working across storefronts, payments, generative pipelines and 3D.
+
+- 🧱 Before that, Principal Engineer at [QLU](https://qlu.ai), where I built the outreach platform on Kafka and event-driven services.
+
+- 🌱 Lately exploring real-time 3D on the web and GPU simulation.
+
+- ⚡ In my free time I read, solve interesting problems and play video games ocasionaly
+
+- 📬 How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-aneeq--akbar-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/aneeq-akbar/)
 
 ---
 
 ### :hammer_and_wrench: Languages and Tools :
 
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux " width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg" title="Firebase" alt="Firebase" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/dbeaver/dbeaver-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/debian/debian-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/digitalocean/digitalocean-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/django/django-plain.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/djangorest/djangorest-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/elasticsearch/elasticsearch-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/express/express-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/graphql/graphql-plain.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/rabbitmq/rabbitmq-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redis/redis-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/sass/sass-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/selenium/selenium-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="Git" **alt="Git" width="40" height="40"/>
-</div>
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,py,django,postgres,redis,kafka,threejs,docker,aws,supabase,tailwind,swift&perline=8" alt="TypeScript, React, Next.js, Node.js, Python, Django, PostgreSQL, Redis, Kafka, Three.js, Docker, AWS, Supabase, Tailwind CSS, Swift" />
+  </a>
+</p>
 
 ---
 
 ### :fire: My Stats :
 
-<a href="https://git.io/streak-stats">
-  <img height=200 align="center" src="http://github-readme-streak-stats.herokuapp.com?user=aneeqakbar&theme=highcontrast&border_radius=4.6&exclude_days=Sun%2CSat" />
-</a>
-<br/>
-<br/>
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aneeqakbar&layout=compact&theme=vision-friendly-dark" />
-</a>
+<img height=200 align="center" src="https://streak-stats.demolab.com?user=aneeqakbar&theme=highcontrast&border_radius=4.6&exclude_days=Sun%2CSat" />
 
 ---
 
-> _"Code is like humor. When you have to explain it, it’s bad."_ – Cory House
+> _"Code is like humor. When you have to explain it, it's bad."_ – Cory House
